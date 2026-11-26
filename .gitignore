@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+output.xlsx
+.vscode/
+.idea/
+.env
+*.log
